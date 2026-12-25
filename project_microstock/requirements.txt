@@ -1,0 +1,32 @@
+# ============================================================
+# requirements.txt
+# Daftar dependencies Python untuk project Optimasi Metadata
+# Microstock (FastAPI + BLIP + TF-IDF + SVM)
+# ============================================================
+
+# --- Backend Framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+jinja2==3.1.4
+
+# --- Machine Learning (TF-IDF + SVM) ---
+# PENTING: versi scikit-learn di bawah ini (1.6.1) disesuaikan dengan versi
+# yang digunakan saat melatih file svm_model.pkl & tfidf_vectorizer.pkl.
+# Jika menggunakan versi scikit-learn yang berbeda, model .pkl tetap bisa
+# dimuat namun akan muncul peringatan (warning) "InconsistentVersionWarning".
+scikit-learn==1.6.1
+joblib==1.4.2
+numpy==1.26.4
+
+# --- Image Processing ---
+Pillow==10.4.0
+
+# --- Image Captioning (BLIP - Hugging Face) ---
+transformers==4.47.1
+torch==2.5.1
+
+# Catatan instalasi torch:
+# - Untuk komputer TANPA GPU (CPU only), instalasi di atas sudah cukup.
+# - Untuk performa lebih cepat dengan GPU NVIDIA (CUDA), silakan lihat
+#   panduan instalasi torch sesuai versi CUDA di https://pytorch.org/get-started/locally/

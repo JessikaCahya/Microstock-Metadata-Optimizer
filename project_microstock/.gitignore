@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+venv311/
+env/
+.venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache model Hugging Face (BLIP) hasil download otomatis
+.cache/
+huggingface_cache/
+
+# File gambar sementara hasil upload
+uploads/*
+!uploads/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
